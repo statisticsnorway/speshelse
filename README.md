@@ -91,8 +91,8 @@ for spesialisthelsetjenester er følgende:
 Før produksjonsløpene kan kjøres må alle kodelistene som omfatter spesialisthelsetjenesten være oppdatert for statistikkåret. 
 
 ### Felles
-+ `KLASS 603`: [Standard for offentlige helseforetak](https://www.ssb.no/klass/klassifikasjoner/603)
-+ `KLASS 604`: [Standard for private helseinstitusjoner med oppdrags- og bestillerdokument](https://www.ssb.no/klass/klassifikasjoner/604)
++ `KLASS 603`: [Kodeliste for offentlige helseforetak](https://www.ssb.no/klass/klassifikasjoner/603)
++ `KLASS 604`: [Kodeliste for private helseinstitusjoner med oppdrags- og bestillerdokument](https://www.ssb.no/klass/klassifikasjoner/604)
 + `KLASS 605`: [Kodeliste for regionale og felleseide støtteforetak i spesialisthelsetjenesten](https://www.ssb.no/klass/klassifikasjoner/605)
 + `KLASS 610`: [Kodeliste for tjenesteområder i spesialisthelsetjenesten](https://www.ssb.no/klass/klassifikasjoner/610)
 + [Korrespondansetabell mellom `KLASS 610` og `KLASS 6`](https://www.ssb.no/klass/klassifikasjoner/610/korrespondanser/898)
