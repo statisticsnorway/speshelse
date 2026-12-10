@@ -7,7 +7,7 @@ Spesialisthelsetjensten er inndelt i følgende statistikkområder:
 + [Spesialisthelsetjenesten - Regnskap](https://github.com/statisticsnorway/stat-speshelse-regnskap)
 + [Spesialisthelsetjenesten - Personell](https://github.com/statisticsnorway/stat-speshelse-personell)
 + [Spesialisthelsetjenesten - Aktivitet og tjenester](https://github.com/statisticsnorway/stat-speshelse-aktivitet)
-+ [Spesialisthelsetjenesten - Ambulanse](https://github.com/statisticsnorway/stat-speshelse-ambulanse))
++ [Spesialisthelsetjenesten - Ambulanse](https://github.com/statisticsnorway/stat-speshelse-ambulanse)
 
 I tillegg ligger programmer relatert til geografiske analyser (GIS) her:
 + [Spesialisthelsetjenesten - Geografiske analyser (GIS)](https://github.com/statisticsnorway/stat-speshelse-gis)
@@ -84,6 +84,7 @@ for spesialisthelsetjenester er følgende:
 + Sende endelig [institusjonsliste](https://github.com/statisticsnorway/speshelse/tree/master/Institusjonslister) til Helsedirektoratet.
 + Oppdatere databehandleravtale med HOD\
   *Databehandleravtalene er lagret her: S330 - Dokumenter\SPESHELSE\9. Støtte og infrastruktur\9.1 Juridisk overbygning*
++ Oppdatere Klass-lister med ny årgang
 
 ## KLASS
 
