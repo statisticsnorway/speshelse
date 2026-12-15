@@ -120,7 +120,6 @@ Før produksjonsløpene kan kjøres må alle kodelistene som omfatter spesialist
 + `KLASS 639`: [Kodeliste for utdanningsgrupper i spesialisthelsetjenesten](https://www.ssb.no/klass/klassifikasjoner/639)
 + `KLASS 647`: [Kodeliste for pasient- og brukerrettede stillinger](https://www.ssb.no/klass/klassifikasjoner/647)
 + `KLASS 676`: [Kodeliste for spesialiteter for avtalespesialistene (innsamling)](https://www.ssb.no/klass/klassifikasjoner/676)
-+ `KLASS 677`: [Kodeliste for spesialiteter for avtalespesialistene (publisert)](https://www.ssb.no/klass/klassifikasjoner/677)
 + [Korrespondansetabell mellom `KLASS 628` og `KLASS 7`](https://www.ssb.no/klass/klassifikasjoner/628/korrespondanser/1007)
 + [Korrespondansetabell mellom `KLASS 639` og `KLASS 207`](https://www.ssb.no/klass/klassifikasjoner/639/korrespondanser/1125)
 + [Korrespondansetabell mellom `KLASS 647` og `KLASS 7`](https://www.ssb.no/klass/klassifikasjoner/647/korrespondanser/1250)
