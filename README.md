@@ -107,9 +107,9 @@ Før produksjonsløpene kan kjøres må alle kodelistene som omfatter spesialist
 + `KLASS 649`: [Kodeliste for tjenesteområder innenfor regnskap i spesialisthelsetjenesten](https://www.ssb.no/klass/klassifikasjoner/649/)
 + `KLASS 687`: [Kodeliste for artskontoinndeling til helseforetakenes balanseregnskap](https://www.ssb.no/klass/klassifikasjoner/687)
 + [Korrespondansetabell mellom `KLASS 602` og `KLASS 610`](https://www.ssb.no/klass/klassifikasjoner/602/korrespondanser/1575)
-+ [Korrespondansetabell mellom `KLASS 606` og `KLASS 652`](https://www.ssb.no/klass/klassifikasjoner/606/korrespondanser/1535)
++ [Korrespondansetabell mellom `KLASS 606` og `KLASS 652`](https://www.ssb.no/klass/klassifikasjoner/606/korrespondanser/2923)
 + [Korrespondansetabell mellom `KLASS 653` og `KLASS 652`](https://www.ssb.no/klass/klassifikasjoner/653/korrespondanser/1408)
-+ [Korrespondansetabell mellom `KLASS 602` og `KLASS 649`](https://www.ssb.no/klass/klassifikasjoner/649/korrespondanser/1575)
++ [Korrespondansetabell mellom `KLASS 602` og `KLASS 649`](https://www.ssb.no/klass/klassifikasjoner/649/korrespondanser/2999)
 
 ### Aktivitet
 + `KLASS 612`: [Kodeliste for døgnplasser og sengedøgn](https://www.ssb.no/klass/klassifikasjoner/612/)
