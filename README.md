@@ -77,9 +77,8 @@ for spesialisthelsetjenester er følgende:
   [Veiledning til testingen finnes her](https://statistics-norway.atlassian.net/wiki/spaces/KOSTRA/pages/5189042443/Testperiode+2026)
 + Lage [produksjonspassord](https://github.com/statisticsnorway/speshelse/blob/master/Droplister/Brukerlister.py) til rapporteringsperioden til skjemaene som rapporteres i innrapporteringsportalen. 
 ### Desember
-+ Oppdatere delregisterene med passord til Altinn-rapporteringen: (26779, 26512, 26492, 26778, 26816)
 + Oppdatere [innrapporteringssiden](https://www.ssb.no/innrapportering/helseforetak). Det gjøres i [Enonic](https://i.ssb.no/xp/admin/tool)
-+ Ferdigstille brev til rapportørene
++ [Ferdigstille brev til rapportørene, og oppdatere delregistrene for kommunikasjon](https://github.com/statisticsnorway/speshelse/blob/master/Ny_Rutine_Rapporteringsbrev_Notat_S330_2026-12.docx)
 + Ferdigstille spesifikasjonsskjemaene for HF og RHF i samarbeid med Samdata, og få lagt dem inn i Altinn.
 + Sende endelig [institusjonsliste](https://github.com/statisticsnorway/speshelse/tree/master/Institusjonslister) til Helsedirektoratet.
 + Oppdatere databehandleravtale med HOD\
