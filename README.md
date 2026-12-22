@@ -53,7 +53,7 @@ for spesialisthelsetjenester er følgende:
 + **Uke 24:** Overføre endelige regnskapsfiler til Helsedirektoratet.
 + **Uke 25:** Publisere statistikk for spesialisthelsetjenester.
 + Lage release på Github av koden som ble brukt til publiseringen.
-+ Låse delregisteret som ble brukt i publiseringen.
++ Stenge delregisteret for oppdatering (i "Registrere delregister/ Beskrivelse av undersøkelse").
 + Sende ut referat fra arbeidsgruppemøtet senest to uker etter møtet.
 ### Juli
 ☀️
